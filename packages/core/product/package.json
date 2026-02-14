@@ -1,0 +1,1 @@
+{"name":"@setledger/product","version":"0.1.0","main":"dist/index.js","scripts":{"build":"tsc"},"dependencies":{"@types/multer":"^2.0.0","@types/node":"^20.19.33","class-transformer":"^0.5.1","class-validator":"^0.14.3","csv-parser":"^3.2.0","exceljs":"^4.4.0","multer":"^2.0.2","typeorm":"^0.3.28"},"devDependencies":{"typescript":"^5.9.3"}}
